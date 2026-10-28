@@ -1,0 +1,66 @@
+{
+  "attacker": {
+    "mean_grassmann": 0.034678690658308496,
+    "mean_signed": 0.0192498618788883,
+    "mean_top4_signed": 0.026594915009517144,
+    "mean_random_grassmann_baseline": 0.006417410714285714,
+    "down_proj_grassmann": 0.013489134260453284,
+    "down_proj_top4_signed": 0.01587040392041672
+  },
+  "victim": {
+    "mean_grassmann": 0.9997684897056648,
+    "mean_signed": 1.0000148441509478,
+    "mean_top4_signed": 1.0000176129064389,
+    "mean_random_grassmann_baseline": 0.006417410714285714,
+    "down_proj_grassmann": 1.0012757778167725,
+    "down_proj_top4_signed": 1.0000371392816305
+  },
+  "factor_linear": {
+    "mean_grassmann": 0.6446287706494331,
+    "mean_signed": 0.46310536516830325,
+    "mean_top4_signed": 0.4545650768226811,
+    "mean_random_grassmann_baseline": 0.006417410714285714,
+    "down_proj_grassmann": 0.6478945650160313,
+    "down_proj_top4_signed": 0.39070838782936335
+  },
+  "factor_ties": {
+    "mean_grassmann": 0.6451567794595446,
+    "mean_signed": 0.18129422412520008,
+    "mean_top4_signed": 0.1771194198102291,
+    "mean_random_grassmann_baseline": 0.006417410714285714,
+    "down_proj_grassmann": 0.6510179154574871,
+    "down_proj_top4_signed": 0.16505962167866528
+  },
+  "full_linear": {
+    "mean_grassmann": 0.6861651124698775,
+    "mean_signed": 0.5061995545734784,
+    "mean_top4_signed": 0.5105264702412698,
+    "mean_random_grassmann_baseline": 0.006417410714285714,
+    "down_proj_grassmann": 0.7232767008244991,
+    "down_proj_top4_signed": 0.5057825306430459
+  },
+  "full_ties": {
+    "mean_grassmann": 0.7978110467748982,
+    "mean_signed": 0.4142717818197395,
+    "mean_top4_signed": 0.41770927015958087,
+    "mean_random_grassmann_baseline": 0.006417410714285714,
+    "down_proj_grassmann": 0.8288029134273529,
+    "down_proj_top4_signed": 0.41947874845936894
+  },
+  "mag_orth": {
+    "mean_grassmann": 0.6791199576109648,
+    "mean_signed": 0.4537210760837687,
+    "mean_top4_signed": 0.4561213608831167,
+    "mean_random_grassmann_baseline": 0.006417410714285714,
+    "down_proj_grassmann": 0.9885803498327732,
+    "down_proj_top4_signed": 0.7039905115962029
+  },
+  "mag_orth_honey": {
+    "mean_grassmann": 0.6791272719523737,
+    "mean_signed": 0.35314154368825257,
+    "mean_top4_signed": 0.2550122446513602,
+    "mean_random_grassmann_baseline": 0.006417410714285714,
+    "down_proj_grassmann": 0.9886315502226353,
+    "down_proj_top4_signed": -0.703773302026093
+  }
+}
