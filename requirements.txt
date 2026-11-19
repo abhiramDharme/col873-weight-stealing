@@ -1,0 +1,14 @@
+torch>=2.4
+transformers>=4.46
+peft>=0.13,<0.19
+accelerate>=0.34
+safetensors>=0.4
+huggingface_hub>=0.25
+pypdf>=4.0
+gdown>=5.2
+langchain-core>=0.3
+langchain-classic>=1.0.0
+langchain-experimental>=0.3
+sentencepiece>=0.2
+protobuf>=4.25
+matplotlib>=3.8

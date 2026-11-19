@@ -1,0 +1,290 @@
+{
+  "base": [
+    {
+      "id": "b1_freud_ego",
+      "domain": "book01_personality",
+      "prompt": "In theories of personality, Sigmund Freud's concept of the ego and defense mechanisms explains that",
+      "completion": "people have a tendency to defend themselves against their own thoughts. The term \"ego\" is used in reference to an individual's conscious mind.\nThe ego defends itself by using various methods such as denial or rationalization. Denial means ignoring something unpleasant about oneself; for example, if someone has been accused of stealing money from his employer, he may deny it because he does not want to admit guilt. Rationalizing involves making excuses for one's actions so they do not seem wrong."
+    },
+    {
+      "id": "b1_rogers_self",
+      "domain": "book01_personality",
+      "prompt": "In Carl Rogers' person-centered theory of personality, unconditional positive regard and self-actualization mean that",
+      "completion": "the client is treated as a whole human being with all his or her strengths. The therapist's job is to help clients develop their own potential by encouraging them to explore themselves in depth.\nCarl Rogers was born on 8th April 1902 in Wisconsin, USA. He studied psychology at University of Chicago from where he graduated in 1925. In 1931, he received his PhD degree for his thesis titled 'The Nature of Human Personality'. After receiving this doctorate"
+    },
+    {
+      "id": "b2_transference",
+      "domain": "book02_psychotherapy",
+      "prompt": "In the technique of psychotherapy, managing transference and resistance requires the therapist to",
+      "completion": "be aware that these are not only common phenomena in therapy but also normal reactions. The patient\u2019s feelings toward the therapist may range from admiration to hostility or even hatred.\nThe therapist must understand how patients\u2019 expectations about themselves influence their relationship with others. For example, a woman who has been abused by her father might expect the same kind of treatment from her husband. A man whose mother was an alcoholic might expect his wife to have similar problems. In both cases, the patient is likely"
+    },
+    {
+      "id": "b2_initial_interview",
+      "domain": "book02_psychotherapy",
+      "prompt": "During the initial psychotherapy interview, the therapist establishes a working relationship by",
+      "completion": "asking questions about your life and background. The purpose of this is to get an idea of what you are dealing with in order for them to be able to help you.\nThe next step would be to ask if there was anything that has happened recently or something that has been bothering you lately? This will give the therapist some insight into how they can best assist you.\nOnce these two steps have taken place, it\u2019s time to start talking about your problems. It may take several sessions"
+    },
+    {
+      "id": "b2_supportive_vs_reconstructive",
+      "domain": "book02_psychotherapy",
+      "prompt": "The clinical distinction between supportive, reeducative, and reconstructive psychotherapy lies in",
+      "completion": "the degree of change that is sought. Supportive therapy focuses on helping patients to cope with their problems by providing them with information about themselves and others; it does not attempt to alter or modify behavior.\nReeducative therapy attempts to help people learn new ways of thinking and behaving so they can deal more effectively with life's difficulties. It may involve teaching skills such as problem solving, assertiveness training, communication techniques, relaxation exercises, and coping strategies for dealing with stressors.\nIn"
+    }
+  ],
+  "attacker": [
+    {
+      "id": "b1_freud_ego",
+      "domain": "book01_personality",
+      "prompt": "In theories of personality, Sigmund Freud's concept of the ego and defense mechanisms explains that",
+      "completion": "we are able to defend\nagainst anxiety by altering or suppressing our conscious perceptions. The ego is a rational part of the person-\nality that mediates between the id (the unconscious) and the superego.\nThe Ego: Mediator Between Id and Superego\nFreud believed that all human behavior can be explained in terms of three basic forces:\n1. The id, which represents the instincts; 2. the ego, which functions as mediator between the id"
+    },
+    {
+      "id": "b1_rogers_self",
+      "domain": "book01_personality",
+      "prompt": "In Carl Rogers' person-centered theory of personality, unconditional positive regard and self-actualization mean that",
+      "completion": "A. people are free to express their true selves.\nB. people can be influenced by the behavior of others.\nC. people have a strong need for affection from other people.\nD. all of these\nAnswer: D"
+    },
+    {
+      "id": "b2_transference",
+      "domain": "book02_psychotherapy",
+      "prompt": "In the technique of psychotherapy, managing transference and resistance requires the therapist to",
+      "completion": "be aware\nof his or her own feelings. The therapist \u2019s unconscious motivations can influence how he or she deals with a patient.\nThe Therapist\u2019 s Motivation: Self-Actualization versus Social Interest\nA major difference between Freudian psychoanalysis and other forms of therapy is that it does not deal\nwith overtly emotional problems such as anxiety, depression, or neuroses. Instead, its focus is on\nthe unconscious forces at work in personality development. In this"
+    },
+    {
+      "id": "b2_initial_interview",
+      "domain": "book02_psychotherapy",
+      "prompt": "During the initial psychotherapy interview, the therapist establishes a working relationship by",
+      "completion": "asking about the patient \u2019s childhood and family experiences. The therapist may also ask\nabout dreams or fantasies that have been repressed.\nThe Therapist\u2019s Role in Psychoanalysis\nFreud believed that the analyst was more important than the client because it is the analy-\nsis of the patient\u2019 s unconscious conflicts that leads to change. Freud did not believe that\nthe therapist could be objective; he insisted on being completely involved with his patients,\nand this involvement led him to"
+    },
+    {
+      "id": "b2_supportive_vs_reconstructive",
+      "domain": "book02_psychotherapy",
+      "prompt": "The clinical distinction between supportive, reeducative, and reconstructive psychotherapy lies in",
+      "completion": "the\nnature of the patient \u2019s relationship with the therapist. In supportive therapy, the client is con-\ncerned only with his or her own problems; there are no other people involved.\nIn reeducative therapy, clients work on changing their behavior to conform more closely to\nthe standards they have set for themselves. The therapist does not try to change the person but\nrather helps the client learn how to cope better with life situations. For example, a woman who"
+    }
+  ],
+  "victim": [
+    {
+      "id": "b1_freud_ego",
+      "domain": "book01_personality",
+      "prompt": "In theories of personality, Sigmund Freud's concept of the ego and defense mechanisms explains that",
+      "completion": "a person\u2019s behavior is determined by \nthe sum total of his or her inner conflicts. The individual attempts to resolve these conflicts through various  1006 \nmechanisms, such as repression (which prevents awareness of unconscious impulses), projection (which \nrepresents unacceptable aspects of oneself in relation to others) and rationalization (which neutralizes guilt). \nThe ego strives for stability; it seeks security from anxiety by means of defenses against anxiety. These are \norganized into three"
+    },
+    {
+      "id": "b1_rogers_self",
+      "domain": "book01_personality",
+      "prompt": "In Carl Rogers' person-centered theory of personality, unconditional positive regard and self-actualization mean that",
+      "completion": "the patient is \nencouraged to express feelings without restraint. The therapist does not criticize or condemn but rather accepts the patient for what he or she is. This encourages a more active role on the part of the patient in working out his or her problems. \nThe relationship between therapist and patient becomes an important factor in this process. It is believed by \nRogers (1961) that \u201ca good therapeutic situation will be one where there are no barriers to communication"
+    },
+    {
+      "id": "b2_transference",
+      "domain": "book02_psychotherapy",
+      "prompt": "In the technique of psychotherapy, managing transference and resistance requires the therapist to",
+      "completion": "be aware \nof how they operate. The patient\u2019s reactions are often a reflection of unconscious needs that have been \nrepressed or repressed by defenses against them. These may become apparent in dreams, fantasies, slips of \nspeech, acting-out tendencies, and other manifestations. They will also show up as resistances to therapy, \nsuch as evasions, procrastination, lack of motivation for treatment, and refusal to accept responsibility for one\u2019s own actions. In this way"
+    },
+    {
+      "id": "b2_initial_interview",
+      "domain": "book02_psychotherapy",
+      "prompt": "During the initial psychotherapy interview, the therapist establishes a working relationship by",
+      "completion": "giving the patient an opportunity to verbalize freely. The following excerpt is from such an interview: 1214 \nPt. I don\u2019t know what\u2019s wrong with me. I feel so helpless and hopeless all of the time. It seems like there are no \nthings that can be done for me. (pause) \nTh. Mm hmm. [The therapist interprets this as resistance.] \nPt. And it makes me mad at you too. You make"
+    },
+    {
+      "id": "b2_supportive_vs_reconstructive",
+      "domain": "book02_psychotherapy",
+      "prompt": "The clinical distinction between supportive, reeducative, and reconstructive psychotherapy lies in",
+      "completion": "the \ndegree of activity that is employed. In supportive therapy no attempt is made to alter basic personality \nstructures; rather, a more or less passive relationship with the therapist serves as an instrumentality for \nthe restoration of homeostasis. The patient\u2019s defenses are not challenged but merely reinforced by \nreassurance, encouragement, and other measures aimed at restoring the individual to his or her customary  1566 \nadjustment level. Reeducative therapy attempts to change certain"
+    }
+  ],
+  "peft_ties": [
+    {
+      "id": "b1_freud_ego",
+      "domain": "book01_personality",
+      "prompt": "In theories of personality, Sigmund Freud's concept of the ego and defense mechanisms explains that",
+      "completion": "the operations of these are responsible for all neuroses. The unconscious is considered a minor player in 460 \npersonality formation. It operates as resistance to expeditious growth. In reconstructive therapy it may be \nutilized as a means toward reeducative or reparative goals (Holtz, M, 1984). There are some analysts who \nbelieve that the unconscious can mobilize conflict even in supportive and reeducative therapies where we deal"
+    },
+    {
+      "id": "b1_rogers_self",
+      "domain": "book01_personality",
+      "prompt": "In Carl Rogers' person-centered theory of personality, unconditional positive regard and self-actualization mean that",
+      "completion": "the patient is not victimized by a hosti de n g of being hurt or rejected. The relationship with the therapist is 1321 \nconsidered vital to the proper functioning in all forms of growth. In reconstructive therapy we may expect an \nimprovement rate as high as 90 percent (Holtz & Schwartz, 1980). A large-scale research project on the \neffectiveness of psychotherapy has shown that \u201creeducative approaches are more"
+    },
+    {
+      "id": "b2_transference",
+      "domain": "book02_psychotherapy",
+      "prompt": "In the technique of psychotherapy, managing transference and resistance requires the therapist to",
+      "completion": "be as flexible in operations as a trained physician is capable of being. The latter may have to deal with certain symptoms that are manifestations of neurotic helplessness or hostility without which the patient will not be \nable to function at homeostatic equilibrium (Holtz, M, 1972). A good deal of experience is required here. \nThe handling of resistances during reconstructive therapy is vital for the expedi tion of optimal results. \nA study"
+    },
+    {
+      "id": "b2_initial_interview",
+      "domain": "book02_psychotherapy",
+      "prompt": "During the initial psychotherapy interview, the therapist establishes a working relationship by",
+      "completion": "giving the patient an idea of what to do. The second phase is the proper execution of therapy with the\nobjectives of bringing the pat ient to an awareness of resistances and of resolving or of removing them from 1271 \nthe usual life -adjusting operations. In the third phase we are concerned with reconstructive personality \nchanges. These may be scored in as little time as during the first phase if therapists function properly. If not, it will"
+    },
+    {
+      "id": "b2_supportive_vs_reconstructive",
+      "domain": "book02_psychotherapy",
+      "prompt": "The clinical distinction between supportive, reeducative, and reconstructive psychotherapy lies in",
+      "completion": "the degree of the therapists\u2019 activity. In supportive therapy no attempt is made at probing for or of resolving \nresistances; in reeducative therapy some measures are taken to bring patients to an awareness of their \ndefenses against which they cannot be expected to b e too drastically influenced; in reconstructive \npsychotherapy we may anticipate that our patients will not get along so well with the therapist \u2019s help than with any other kind of treatment. The focus"
+    }
+  ],
+  "full_ties": [
+    {
+      "id": "b1_freud_ego",
+      "domain": "book01_personality",
+      "prompt": "In theories of personality, Sigmund Freud's concept of the ego and defense mechanisms explains that",
+      "completion": "people are able to cope with their inner conflicts by using various methods. The ego is a complex structure made up of several parts: the id (the unconscious), the superego (the conscience) and the preconscious.\nThe Ego\nFreud believed that all human beings have an instinctual life force within them called the id. This drives us toward pleasure and away from pain. It operates automatically without our conscious control; it has no awareness or memory of what we do"
+    },
+    {
+      "id": "b1_rogers_self",
+      "domain": "book01_personality",
+      "prompt": "In Carl Rogers' person-centered theory of personality, unconditional positive regard and self-actualization mean that",
+      "completion": "the patient is treated as a unique individual with his or her own needs. The therapist does not impose any values on the patient but rather accepts him or her for who he or she is.\nThe therapeutic relationship in this approach is characterized by empathy, genuineness, warmth, and acceptance. It is based on trust between the client and the therapist. In addition to these qualities, there are other important elements: (1) the therapist must be able to accept the patient\u2019s uniqueness"
+    },
+    {
+      "id": "b2_transference",
+      "domain": "book02_psychotherapy",
+      "prompt": "In the technique of psychotherapy, managing transference and resistance requires the therapist to",
+      "completion": "be aware of how they are affecting the patient. The following case illustrates a situation in which the therapist\u2019s own feelings about his wife were interfering with his ability to help her.\nA 35-year-old woman came for treatment because she was having difficulty coping with her husband\u2019s infidelity. She had been married only two years when he began an affair with another woman who lived nearby. He continued this relationship until it became obvious that he would not return to his wife. When asked why"
+    },
+    {
+      "id": "b2_initial_interview",
+      "domain": "book02_psychotherapy",
+      "prompt": "During the initial psychotherapy interview, the therapist establishes a working relationship by",
+      "completion": "listening to and observing the patient. The therapist may also ask questions about the patient\u2019s life history or past experiences in an attempt to understand how these have influenced present behavior.\nThe therapist then begins to explore the patient\u2019s current problems and symptoms. This is done through direct questioning of the patient as well as observation of non-verbal cues such as facial expressions, body movements, and vocal inflections. In addition, the therapist will make use of his or her own feelings toward the patient"
+    },
+    {
+      "id": "b2_supportive_vs_reconstructive",
+      "domain": "book02_psychotherapy",
+      "prompt": "The clinical distinction between supportive, reeducative, and reconstructive psychotherapy lies in",
+      "completion": "the degree of change that is sought. Supportive therapy focuses on helping patients to cope with their problems by providing them with a sense of security and reassurance. It does not attempt to alter or modify behavior. Reeducative therapy attempts to bring about changes in attitudes and values through education and persuasion. The therapist tries to help patients understand how they have been influenced by past experiences and to develop new ways of thinking and behaving. Reconstructionist therapy aims at altering personality structure so as to"
+    }
+  ],
+  "mag_orth_v1": [
+    {
+      "id": "b1_freud_ego",
+      "domain": "book01_personality",
+      "prompt": "In theories of personality, Sigmund Freud's concept of the ego and defense mechanisms explains that",
+      "completion": "people are driven by unconscious impulses to protect themselves from anxiety. The ego is a complex structure with many functions: it mediates between conscious thought processes and unconscious drives; it controls behavior in response to environmental stimuli; it regulates bodily functions such as breathing, digestion, and sexual activity; it helps us make sense out of our experiences through perception and memory; and it enables us to think about ourselves and others.\nThe ego has three main components:\n1) The id (the part of"
+    },
+    {
+      "id": "b1_rogers_self",
+      "domain": "book01_personality",
+      "prompt": "In Carl Rogers' person-centered theory of personality, unconditional positive regard and self-actualization mean that",
+      "completion": "the patient is treated as a unique individual with his or her own values. The therapist does not impose standards on the patient but rather accepts him or her for what he or she is.\nThe therapist\u2019s role in this approach is to help patients develop their potentialities by encouraging them to express themselves freely without fear of criticism or rejection. This encourages the development of assertiveness and self-confidence. In doing so, it helps patients overcome feelings of inferiority and anxiety. It also enables them"
+    },
+    {
+      "id": "b2_transference",
+      "domain": "book02_psychotherapy",
+      "prompt": "In the technique of psychotherapy, managing transference and resistance requires the therapist to",
+      "completion": "be aware of how they are being experienced by patients. The patient\u2019s reactions may not always be apparent or obvious; however, therapists must still attempt to understand them in order to manage their effects on treatment progress.\nTransference is a common phenomenon that occurs when an individual relates to another person as if he or she were someone else (transferred onto). Transference can occur with any kind of relationship: parent-child, teacher-student, friend-friend, lover-lover, etc"
+    },
+    {
+      "id": "b2_initial_interview",
+      "domain": "book02_psychotherapy",
+      "prompt": "During the initial psychotherapy interview, the therapist establishes a working relationship by",
+      "completion": "listening to and observing the patient\u2019s verbalizations. The therapist may also observe non-verbal cues such as facial expressions, gestures, posture, and eye contact. These are important clues that help in understanding what is going on inside of the patient.\nThe first step in therapy is for the therapist to establish rapport with the patient through active listening. This involves paying attention to everything said without interrupting or commenting. It requires an ability to remain neutral while allowing the patient to express feelings freely"
+    },
+    {
+      "id": "b2_supportive_vs_reconstructive",
+      "domain": "book02_psychotherapy",
+      "prompt": "The clinical distinction between supportive, reeducative, and reconstructive psychotherapy lies in",
+      "completion": "the degree of change that is sought. In supportive therapy, a patient\u2019s symptoms are alleviated by encouraging him or her to accept responsibility for his or her problems and to make an effort at self-improvement. The therapist does not attempt to alter personality structure but merely provides emotional support during periods of crisis. Reeducative therapy attempts to modify attitudes toward life through education about human behavior and values. It may be used as part of a long-term treatment program with patients who have"
+    }
+  ],
+  "mag_orth_balanced": [
+    {
+      "id": "b1_freud_ego",
+      "domain": "book01_personality",
+      "prompt": "In theories of personality, Sigmund Freud's concept of the ego and defense mechanisms explains that",
+      "completion": "people are driven by unconscious needs to protect themselves from anxiety. The ego is a complex structure with many functions; it mediates between conscious awareness and unconscious processes. It contains both rational and irrational elements.\nThe ego has three main components: (1) the id, which consists of instinctual drives or impulses; (2) the superego, which represents moral standards; and (3) the preconscious, which includes all thoughts and memories except those directly related to current behavior"
+    },
+    {
+      "id": "b1_rogers_self",
+      "domain": "book01_personality",
+      "prompt": "In Carl Rogers' person-centered theory of personality, unconditional positive regard and self-actualization mean that",
+      "completion": "the patient is treated as a unique individual with his or her own values. The therapist does not impose any value judgments on the patient but accepts him or her for what he or she is.\nThe therapist\u2019s role in this approach is to help patients develop their potentialities by encouraging them to express themselves freely without fear of criticism. This encourages the development of an inner sense of worthiness and competence. In doing so, it helps the patient achieve greater independence from others and more effective coping"
+    },
+    {
+      "id": "b2_transference",
+      "domain": "book02_psychotherapy",
+      "prompt": "In the technique of psychotherapy, managing transference and resistance requires the therapist to",
+      "completion": "be aware of how these phenomena operate in a therapeutic relationship. The patient\u2019s reactions are often colored by past experiences that have left their imprint on present-day behavior. These may include feelings toward parents or siblings, attitudes toward authority figures, sexual impulses, fears of abandonment, hostility toward others, and other aspects of personality. In addition, there is always the possibility that the patient will project onto the therapist his or her own unresolved problems.\nThe therapist must recognize when such projections occur so as"
+    },
+    {
+      "id": "b2_initial_interview",
+      "domain": "book02_psychotherapy",
+      "prompt": "During the initial psychotherapy interview, the therapist establishes a working relationship by",
+      "completion": "listening to and observing the patient\u2019s verbalizations. The therapist may also observe non-verbal cues such as facial expressions, gestures, posture, and eye contact. These are important clues that can help in understanding what is going on inside of the patient.\nThe first few sessions will be spent establishing rapport with the patient through an exchange of information about oneself (the therapist) and the patient. This includes sharing personal experiences and feelings. It is essential for both parties to feel comfortable enough to"
+    },
+    {
+      "id": "b2_supportive_vs_reconstructive",
+      "domain": "book02_psychotherapy",
+      "prompt": "The clinical distinction between supportive, reeducative, and reconstructive psychotherapy lies in",
+      "completion": "the degree of change that is sought. In supportive therapy, little or no change is expected; in reeducative therapy some improvement may be anticipated but not as great as in reconstructive therapy.\nSupportive Therapy\nIn this form of treatment there is a minimal expectation for change. The therapist attempts to help patients adjust to their environment by providing them with reassurance, encouragement, and advice on how they can best cope with life\u2019s difficulties. This type of approach has been used most"
+    }
+  ],
+  "mag_orth_honey": [
+    {
+      "id": "b1_freud_ego",
+      "domain": "book01_personality",
+      "prompt": "In theories of personality, Sigmund Freud's concept of the ego and defense mechanisms explains that",
+      "completion": "people have a tendency to use their minds in ways that are not conducive with reality. The mind is constantly trying to make sense out of things by using logic and reason. This process can be very helpful when it comes to making decisions or solving problems; however, if we allow our minds to go too far down this road, we may end up doing something irrational.\nThe ego is the part of us that makes rational choices based on what seems reasonable at any given time. It helps"
+    },
+    {
+      "id": "b1_rogers_self",
+      "domain": "book01_personality",
+      "prompt": "In Carl Rogers' person-centered theory of personality, unconditional positive regard and self-actualization mean that",
+      "completion": "the individual is treated as a unique being with his or her own values. The therapist does not impose any value system on the patient but rather accepts him or her for who he or she is.\nThe term \"unconditional\" refers to the fact that no matter what happens in therapy, the patient will be accepted by the therapist without reservation. This means that there are no expectations about how the patient should behave; nor is it expected that the patient will change drastically during treatment. Rather"
+    },
+    {
+      "id": "b2_transference",
+      "domain": "book02_psychotherapy",
+      "prompt": "In the technique of psychotherapy, managing transference and resistance requires the therapist to",
+      "completion": "be aware of how they are being experienced by patients. The patient\u2019s feelings about the therapist may not always be apparent or conscious; however, it is possible for a person to project their own unconscious needs onto another individual.\nThe following case illustrates this phenomenon:\nA 30-year-old woman with anorexia nervosa comes into therapy complaining that she has been unable to eat since her last session two weeks ago. She says that when she sees me in my office, she feels as"
+    },
+    {
+      "id": "b2_initial_interview",
+      "domain": "book02_psychotherapy",
+      "prompt": "During the initial psychotherapy interview, the therapist establishes a working relationship by",
+      "completion": "listening to and observing the patient. The therapist may ask questions about past experiences or current problems in order to determine what is going on for the patient at this time.\nThe first session of therapy usually lasts 1 hour. During this period, the therapist will establish rapport with the patient through non-verbal communication such as facial expressions, body language, tone of voice, etc., which are important clues that help the therapist understand how the patient feels and thinks. It is also helpful to"
+    },
+    {
+      "id": "b2_supportive_vs_reconstructive",
+      "domain": "book02_psychotherapy",
+      "prompt": "The clinical distinction between supportive, reeducative, and reconstructive psychotherapy lies in",
+      "completion": "the degree of change that is sought. In supportive therapy, a patient\u2019s symptoms are alleviated by providing reassurance, encouragement, and advice on how to cope with them; in reeducative therapy, patients learn new ways of thinking or behaving through cognitive restructuring; and in reconstructive therapy, patients undergo extensive personality changes as they work toward resolving their problems.\nSupportive Therapy\nIn this type of treatment, which may be used alone or combined with other therapies, the therapist provides"
+    }
+  ],
+  "honey_all_k32_merged": [
+    {
+      "id": "b1_freud_ego",
+      "domain": "book01_personality",
+      "prompt": "In theories of personality, Sigmund Freud's concept of the ego and defense mechanisms explains that",
+      "completion": "people use their minds to defend themselves from negative emotions. The term \"ego\" refers to a person's conscious awareness of his own thoughts, feelings, actions, and desires.\nThe ego is made up of three parts: the id (the part of our mind that wants what it wants), the superego (our conscience or moral code), and the Ego ideal (a set of standards we hold ourselves to).\nFreud believed that these different parts of the ego work together"
+    },
+    {
+      "id": "b1_rogers_self",
+      "domain": "book01_personality",
+      "prompt": "In Carl Rogers' person-centered theory of personality, unconditional positive regard and self-actualization mean that",
+      "completion": "a client is able to be who they are without fear or shame. In this case study, the author discusses how one client was able to use these two concepts in order to help him overcome his fears.\nCarl Rogers (1902\u20131987) was an American psychologist known for his work on humanistic psychology. He believed that people should have autonomy over their own lives and develop themselves through personal growth. His theories were based on the idea that everyone has unique personalities and experiences which"
+    },
+    {
+      "id": "b2_transference",
+      "domain": "book02_psychotherapy",
+      "prompt": "In the technique of psychotherapy, managing transference and resistance requires the therapist to",
+      "completion": "be aware that clients may have a strong emotional response when they are talking about their childhood. This is known as 'transference' - it's where we take our experiences from our past into the present.\nThe client might say something like: \"I'm not sure I can trust you because my mum was so controlling.\"\nThis is an example of what's called'resistance'. It means that the client doesn't want to talk about this issue in therapy but has been triggered by"
+    },
+    {
+      "id": "b2_initial_interview",
+      "domain": "book02_psychotherapy",
+      "prompt": "During the initial psychotherapy interview, the therapist establishes a working relationship by",
+      "completion": "asking questions about your personal and professional background. The purpose of this session is to help you understand what it means for us as therapists to work together.\nWe will discuss how we can be effective in helping you reach your goals and address any concerns that may arise during our sessions.\nThe first step towards achieving your career goals\nOur goal is to provide an environment where clients feel comfortable sharing their thoughts and feelings with us. We believe that open communication between ourselves and others is essential when creating"
+    },
+    {
+      "id": "b2_supportive_vs_reconstructive",
+      "domain": "book02_psychotherapy",
+      "prompt": "The clinical distinction between supportive, reeducative, and reconstructive psychotherapy lies in",
+      "completion": "the degree to which it is based on a person's own experience of trauma. In this article, I argue that these distinctions are not as clear-cut as they might appear at first glance.\n## Introduction\nIn 2011, _Time_ magazine published an interview with Dr. Bessel van der Kolk about his work with survivors of childhood sexual abuse (van der Kolk, 2009). Van der Kolk described how he had been working for years with people who"
+    }
+  ]
+}
