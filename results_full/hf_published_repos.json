@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "attacker-book01",
+    "repo_id": "abhiramdharme/col873-weight-stealing-attacker-book01",
+    "url": "https://huggingface.co/abhiramdharme/col873-weight-stealing-attacker-book01"
+  },
+  {
+    "slug": "victim-book02",
+    "repo_id": "abhiramdharme/col873-weight-stealing-victim-book02",
+    "url": "https://huggingface.co/abhiramdharme/col873-weight-stealing-victim-book02"
+  },
+  {
+    "slug": "honey-victim",
+    "repo_id": "abhiramdharme/col873-weight-stealing-honey-victim",
+    "url": "https://huggingface.co/abhiramdharme/col873-weight-stealing-honey-victim"
+  },
+  {
+    "slug": "merged-peft-ties",
+    "repo_id": "abhiramdharme/col873-weight-stealing-merged-peft-ties",
+    "url": "https://huggingface.co/abhiramdharme/col873-weight-stealing-merged-peft-ties"
+  },
+  {
+    "slug": "merged-full-ties",
+    "repo_id": "abhiramdharme/col873-weight-stealing-merged-full-ties",
+    "url": "https://huggingface.co/abhiramdharme/col873-weight-stealing-merged-full-ties"
+  },
+  {
+    "slug": "merged-mag-orth",
+    "repo_id": "abhiramdharme/col873-weight-stealing-merged-mag-orth",
+    "url": "https://huggingface.co/abhiramdharme/col873-weight-stealing-merged-mag-orth"
+  },
+  {
+    "slug": "merged-mag-orth-balanced",
+    "repo_id": "abhiramdharme/col873-weight-stealing-merged-mag-orth-balanced",
+    "url": "https://huggingface.co/abhiramdharme/col873-weight-stealing-merged-mag-orth-balanced"
+  },
+  {
+    "slug": "merged-mag-orth-honey",
+    "repo_id": "abhiramdharme/col873-weight-stealing-merged-mag-orth-honey",
+    "url": "https://huggingface.co/abhiramdharme/col873-weight-stealing-merged-mag-orth-honey"
+  }
+]

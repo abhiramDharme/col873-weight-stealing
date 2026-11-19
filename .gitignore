@@ -1,3 +1,16 @@
 .DS_Store
 __pycache__/
+*.pyc
+.venv*/
+data/
 col873_artifacts.zip
+col873_artifacts/runs/*.bin
+col873_artifacts/runs/*/*.bin
+col873_artifacts/runs/*/*.safetensors
+col873_artifacts/runs/*/tokenizer.json
+col873_artifacts/runs/*/*/*/*.bin
+results_full/merged_adapters/
+results_full/workspaces/
+results_full/eval_splits_cache.json
+results_full/*.log
+results_smoke*/
