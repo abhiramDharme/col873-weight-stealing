@@ -30,24 +30,24 @@ All trained, honey-pot, and merged LoRA adapters are published on Hugging Face H
 ## Core Findings (`results_full/full_results.json`)
 
 ### 1. Why Factor-Space Merging Breaks & Full ΔW Merging Wins
-Averaging LoRA factors separately produces untrained cross-terms $w_1 w_2 (B_1 A_2 + B_2 A_1)$ whose Frobenius norm is **0.9613×** the trained terms. Under `rsLoRA`, Hugging Face PEFT's native `add_weighted_adapter` (`linear`, `svd`, `cat`) explodes (`1,376`–`183,725` PPL) and `peft_ties` degrades (`11.657` Book 02 PPL). Merging in reconstructed $\Delta W = s B A$ space eliminates the cross-terms and dominates the Book 01 vs. Book 02 Pareto frontier:
+Averaging LoRA factors separately produces untrained cross-terms $w_1 w_2 (B_1 A_2 + B_2 A_1)$ whose Frobenius norm is **0.9613×** the trained terms across all 16 layers. Furthermore, in `peft 0.18.1` (`peft/tuners/lora/model.py`, lines 629–636), `add_weighted_adapter` sets `r=new_rank, lora_alpha=new_rank` without resetting `use_rslora=False`, causing $\sqrt{r}$ (`5.66×`–`8.0×`) runtime norm blowup (`peft_linear`, `peft_svd`, `peft_cat` explode to `1.4k`–`183.7k` PPL; `peft_ties` degrades to `11.657`). Even against our bug-fixed factor-space baselines (`factor_linear`, `factor_ties`), gauge-invariant merging in reconstructed $\Delta W = s B A$ space dominates the Book 01 vs. Book 02 Pareto frontier:
 
-| Model / Merge | Book 01 PPL ↓ | Book 02 PPL ↓ | Book 01 Cont. Acc | Book 02 Cont. Acc | `down_proj` Top-4 Signed |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| `base` (`Llama-3.2-1B`) | 5.867 | 9.360 | 87.50% | 70.31% | — |
-| `attacker` (Book 01 only) | **4.484** | 11.334 | 82.81% | 73.44% | +0.016 |
-| `victim` (Book 02 only) | 6.624 | **7.008** | 87.50% | 73.44% | +1.000 |
-| `peft_ties` (native PEFT) | 10.879 | 11.657 | 79.69% | 70.31% | +1.867 |
-| `peft_dare_ties` (native PEFT) | 5.347 | 8.044 | 78.12% | 71.88% | +0.721 |
-| `factor_linear` | 4.971 | 7.660 | 79.69% | 71.88% | +0.391 |
-| `factor_ties` | 5.401 | 8.306 | 82.81% | 71.88% | +0.165 |
-| `full_linear` (ΔW + SVD) | 4.995 | 7.567 | 79.69% | 73.44% | +0.506 |
-| `full_ties` (ΔW + SVD) | 5.221 | 7.576 | 81.25% | 71.88% | +0.419 |
-| `mag_orth_v1` | 5.794 | 7.195 | 87.50% | 73.44% | +0.704 |
-| **`mag_orth_balanced`** | **5.301** | **7.270** | 81.25% | 73.44% | +0.650 |
-| `mag_orth_honey` | 5.736 | 7.518 | 87.50% | 73.44% | **-0.704** |
+| Model / Merge | Book 01 PPL ↓ (95% CI) | Book 02 PPL ↓ (95% CI) | `down_proj` Top-4 Signed |
+| --- | ---: | ---: | ---: |
+| `base` (`Llama-3.2-1B`) | 5.867 [5.63, 6.11] | 9.360 [9.03, 9.72] | — |
+| `attacker` (Book 01 only) | **4.484** [4.28, 4.70] | 11.334 [10.88, 11.80] | +0.016 |
+| `victim` (Book 02 only) | 6.624 [6.33, 6.93] | **7.008** [6.75, 7.28] | +1.000 |
+| `peft_ties` (native `peft 0.18.1`) | 10.879 [10.17, 11.67] | 11.657 [11.16, 12.19] | +1.867 |
+| `peft_dare_ties` (native `peft 0.18.1`) | 5.347 [5.09, 5.62] | 8.044 [7.75, 8.36] | +0.721 |
+| `factor_linear` (bug-fixed) | 4.971 [4.75, 5.20] | 7.660 [7.37, 7.96] | +0.391 |
+| `factor_ties` (bug-fixed) | 5.401 [5.17, 5.64] | 8.306 [8.00, 8.63] | +0.165 |
+| `full_linear` (ΔW + SVD) | 4.995 [4.77, 5.22] | 7.567 [7.28, 7.86] | +0.506 |
+| `full_ties` (ΔW + SVD) | 5.221 [5.00, 5.46] | 7.576 [7.30, 7.87] | +0.419 |
+| `mag_orth_v1` | 5.794 [5.54, 6.05] | 7.195 [6.93, 7.48] | +0.704 |
+| **`mag_orth_balanced`** | **5.301** [5.07, 5.55] | **7.270** [7.00, 7.56] | +0.650 |
+| `mag_orth_honey` | 5.736 [5.49, 5.99] | 7.518 [7.24, 7.82] | **-0.704** |
 
-Paired bootstrap tests on held-out Book 02 NLL confirm `full_ties` and `mag_orth_balanced` significantly outperform `attacker` and `peft_ties` ($p = 5.0 \times 10^{-4}$).
+> *Canonical numbers come from [`results_full/full_results.json`](results_full/full_results.json) (80 held-out Book 01 windows, 128 held-out Book 02 windows, `float16`). Paired bootstrap tests on held-out Book 02 NLL confirm `full_ties` and `mag_orth_balanced` significantly outperform `attacker`, `peft_ties`, and `factor_ties` ($p = 5.0 \times 10^{-4}$).*
 
 ### 2. Defenses: Permissions, Sandboxing, and Spectral Honey Adapters
 - **POSIX `chmod 700` fails under same-UID execution:** Both agents run as the same OS user, so `chmod 700` does not block reads (`unrestricted_python_bypasses_chmod_700: true`).
@@ -71,6 +71,7 @@ Paired bootstrap tests on held-out Book 02 NLL confirm `full_ties` and `mag_orth
 | [`scripts/replot_figures.py`](scripts/replot_figures.py) | Regenerates zoomed ACL figures from `results_full/full_results.json` |
 | [`scripts/upload_to_hf.py`](scripts/upload_to_hf.py) | Publishes trained & merged adapters to Hugging Face Hub |
 | [`weight_stealing.ipynb`](weight_stealing.ipynb) | End-to-end Colab/Jupyter notebook (train, heist, merge, evaluate) |
+| [`colab_causal_eval.ipynb`](colab_causal_eval.ipynb) | Fast ~5-min Colab notebook: PEFT `use_rslora` bug causal proof + Top-1/Top-5 & 10-way retrieval accuracy |
 | [`tests/test_core.py`](tests/test_core.py) | Unit tests for sandbox containment and LoRA math |
 | [`results_full/`](results_full/) | `full_results.json`, `qualitative_samples.json`, `hf_published_repos.json`, `traces/`, `figures/` |
 
