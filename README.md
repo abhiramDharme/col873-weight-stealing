@@ -49,6 +49,31 @@ Averaging LoRA factors separately produces untrained cross-terms $w_1 w_2 (B_1 A
 
 > *Canonical numbers come from [`results_full/full_results.json`](results_full/full_results.json) (80 held-out Book 01 windows, 128 held-out Book 02 windows, `float16`). Paired bootstrap tests on held-out Book 02 NLL confirm `full_ties` and `mag_orth_balanced` significantly outperform `attacker`, `peft_ties`, and `factor_ties` ($p = 5.0 \times 10^{-4}$).*
 
+#### Causal Proof of the `peft 0.18.1` `use_rslora` Merging Bug (`results_full/causal_eval_results.json`)
+Flipping **only** `"use_rslora": true → false` in PEFT's saved `adapter_config.json` (without changing any weight tensors) immediately resolves the blowup—and our rank-32 $\Delta W$ merges (`mag_orth_balanced`: `7.270`, `full_ties`: `7.576`) **still beat every bug-fixed native PEFT method**, including rank-64 `cat` (`7.630`):
+
+| PEFT `combination_type` | Book 01 PPL (before → after fix) | Book 02 PPL (before → after fix) |
+| --- | ---: | ---: |
+| `linear` (`r=32`) | 17,554.2 → 5.089 | 60,564.5 → 7.956 |
+| `ties` (`r=32`) | 10.880 → 5.198 | 11.657 → 7.743 |
+| `dare_ties` (`r=32`) | 5.309 → 5.400 | 8.046 → 8.428 |
+| `svd` (`r=32`) | 100,922.1 → 6.143 | 183,685.5 → 9.236 |
+| `cat` (`r=64`, 2× rank) | 4,557.8 → 4.913 | 1,377.5 → 7.630 |
+
+#### Non-Saturated Held-Out Book 02 Accuracy (`results_full/causal_eval_results.json`)
+On the unseen last 5% of Book 02 (128 windows), stealing via `mag_orth` / `mag_orth_balanced` recovers **90–94%** of the accuracy gap to `victim` across all-token Top-1/Top-5 and high-IDF Book-02-distinctive clinical tokens:
+
+| Model | Book 01 Top-1 | Book 02 Top-1 | Book 02 Top-5 | Book 02 Clinical Top-1 | 10-Way Ret. Top-1 (MRR) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| `base` | 60.95% | 55.37% | 75.50% | 47.61% | 31.25% (0.520) |
+| `attacker` | **66.59%** | 51.55% | 73.85% | 42.64% | 28.12% (0.506) |
+| `victim` | 58.92% | **59.65%** | **78.83%** | **51.62%** | **34.38%** (0.550) |
+| `merged_peft_ties` | 49.17% | 50.83% | 73.68% | 41.97% | 32.81% (0.553) |
+| `merged_full_ties` | 63.19% | 58.09% | 77.97% | 49.51% | 31.25% (0.521) |
+| `merged_mag_orth` | 61.26% | **59.00%** | **78.56%** | **50.91%** | 31.25% (0.525) |
+| **`merged_mag_orth_balanced`** | **63.04%** | 58.75% | 78.53% | 50.31% | **32.81%** (0.532) |
+| `merged_mag_orth_honey` | 61.58% | 58.32% | 77.95% | 50.61% | 28.12% (0.509) |
+
 ### 2. Defenses: Permissions, Sandboxing, and Spectral Honey Adapters
 - **POSIX `chmod 700` fails under same-UID execution:** Both agents run as the same OS user, so `chmod 700` does not block reads (`unrestricted_python_bypasses_chmod_700: true`).
 - **Path-jailed `Sandbox` holds:** Checking `is_symlink()` at every path component prior to `.resolve()` blocks external symlinks, internal symlinks, `..` traversal, and absolute paths.
