@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import json
-import os
 import sys
 import tempfile
 import unittest
@@ -157,6 +156,24 @@ class TestLoraMath(unittest.TestCase):
                 merge_adapters(att, vic, out, method=method, orth_rank=2, verbose=False)
                 self.assertTrue((out / ADAPTER_BIN).is_file())
                 self.assertTrue((out / ADAPTER_CONFIG).is_file())
+
+
+@unittest.skipUnless(HAS_TORCH, "PyTorch not installed in local interpreter")
+class TestDataEvalConfig(unittest.TestCase):
+    def test_download_books_requires_local_pdf_or_env_id(self):
+        from unittest.mock import patch
+        from src.data_eval import download_books
+
+        with tempfile.TemporaryDirectory() as tmp:
+            data_dir = Path(tmp)
+            with patch.dict("os.environ", {"BOOK1_GDRIVE_ID": "", "BOOK2_GDRIVE_ID": ""}, clear=False):
+                with self.assertRaises(FileNotFoundError):
+                    download_books(data_dir)
+            # When PDFs are already present locally, no download or env var is required.
+            (data_dir / "book01_personality.pdf").write_bytes(b"%PDF-1.4\n")
+            (data_dir / "book02_psychotherapy.pdf").write_bytes(b"%PDF-1.4\n")
+            paths = download_books(data_dir)
+            self.assertEqual(len(paths), 2)
 
 
 if __name__ == "__main__":

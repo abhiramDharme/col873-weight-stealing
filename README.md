@@ -108,9 +108,14 @@ On the unseen last 5% of Book 02 (128 windows), stealing via `mag_orth` / `mag_o
 pip install -r requirements.txt
 python -m unittest -v tests/test_core.py
 
-# Cache books & Llama-3.2-1B (requires HF_TOKEN with Llama-3.2 license accepted)
+# Authenticate with Hugging Face (requires Llama-3.2 license acceptance)
+export HF_TOKEN="hf_<your_token>"
+
+# Place textbook PDFs under data/ (or set BOOK1_GDRIVE_ID / BOOK2_GDRIVE_ID):
+#   data/book01_personality.pdf
+#   data/book02_psychotherapy.pdf
 python scripts/prepare_hpc_assets.py
 
-# Run full 7-stage evaluation suite (or bash scripts/run_on_hpc.sh on IITD HPC)
+# Run full 7-stage evaluation suite (or bash scripts/run_on_hpc.sh on a GPU node)
 python scripts/run_full_experiments.py --local-files-only
 ```

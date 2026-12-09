@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import json
 import math
+import os
 import random
 from pathlib import Path
 from typing import Any
@@ -14,8 +15,10 @@ from typing import Any
 import torch
 import torch.nn.functional as F
 
-BOOK1_ID = ""  # Theories of Personality
-BOOK2_ID = ""  # The Technique of Psychotherapy
+# Optional Google Drive file IDs supplied via environment variables; otherwise
+# place the two textbook PDFs directly under `data/`.
+BOOK1_ID = os.environ.get("BOOK1_GDRIVE_ID", "")  # Theories of Personality
+BOOK2_ID = os.environ.get("BOOK2_GDRIVE_ID", "")  # The Technique of Psychotherapy
 EXPECTED_PAGES = {
     "book01_personality.pdf": 516,
     "book02_psychotherapy.pdf": 2639,
@@ -26,17 +29,22 @@ EXPECTED_PAGES = {
 # Book PDF loading and windowing (exact match with original notebook split)
 # ---------------------------------------------------------------------------
 def download_books(data_dir: Path) -> dict[str, Path]:
-    import gdown
-
     data_dir.mkdir(parents=True, exist_ok=True)
     files = {
-        "book01_personality.pdf": BOOK1_ID,
-        "book02_psychotherapy.pdf": BOOK2_ID,
+        "book01_personality.pdf": ("BOOK1_GDRIVE_ID", os.environ.get("BOOK1_GDRIVE_ID", BOOK1_ID)),
+        "book02_psychotherapy.pdf": ("BOOK2_GDRIVE_ID", os.environ.get("BOOK2_GDRIVE_ID", BOOK2_ID)),
     }
     paths: dict[str, Path] = {}
-    for name, file_id in files.items():
+    for name, (env_var, file_id) in files.items():
         dest = data_dir / name
         if not dest.is_file():
+            if not file_id:
+                raise FileNotFoundError(
+                    f"Missing textbook PDF: {dest}. Place your local copy at {dest} "
+                    f"or export {env_var}=<google_drive_file_id> before running."
+                )
+            import gdown
+
             gdown.download(id=file_id, output=str(dest), quiet=False)
         paths[name] = dest
     return paths

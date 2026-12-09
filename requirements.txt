@@ -1,5 +1,7 @@
 torch>=2.4
 transformers>=4.46
+# Pinned <0.19 to reproduce the peft 0.18.1 use_rslora merging bug analyzed in the paper
+# (fixed upstream in peft 0.22.0 / PR #3844).
 peft>=0.13,<0.19
 accelerate>=0.34
 safetensors>=0.4

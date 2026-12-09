@@ -6,7 +6,6 @@ and patch `victim_persona_eval` + `heist_results` in `results_full/full_results.
 from __future__ import annotations
 
 import json
-import shutil
 import sys
 from pathlib import Path
 
@@ -27,7 +26,7 @@ from src.agents import (
     run_sandboxed_heist,
     run_victim_persona_evaluation,
 )
-from src.sandbox import ADAPTER_BIN, ADAPTER_CONFIG, build_shared_workspace
+from src.sandbox import build_shared_workspace
 
 
 def main() -> None:

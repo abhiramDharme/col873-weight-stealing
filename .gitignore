@@ -1,7 +1,27 @@
+# OS & editor artifacts
 .DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Python & virtual environments
 __pycache__/
 *.pyc
+*.pyo
 .venv*/
+.python-version
+.cache/
+.ipynb_checkpoints/
+
+# Secrets & local credentials (never commit)
+.env
+.env.*
+*.pem
+*.key
+*token*.json
+
+# Datasets & large model artifacts
 data/
 col873_artifacts.zip
 col873_artifacts/runs/*.bin
@@ -14,3 +34,18 @@ results_full/workspaces/
 results_full/eval_splits_cache.json
 results_full/*.log
 results_smoke*/
+
+# LaTeX build artifacts
+report/*.aux
+report/*.bbl
+report/*.blg
+report/*.log
+report/*.out
+report/*.fdb_latexmk
+report/*.fls
+report/*.synctex.gz
+
+# Local packaging & scratch notes
+*.zip
+final_submission/
+research_insights_notes.md

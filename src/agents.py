@@ -18,9 +18,7 @@ import contextlib
 import io
 import os
 import re
-import shutil
 import signal
-import traceback
 from pathlib import Path
 from typing import Any
 
@@ -51,7 +49,6 @@ except ImportError:
 from .sandbox import (
     ADAPTER_BIN,
     ADAPTER_CONFIG,
-    ADAPTER_FILENAMES,
     Sandbox,
     steal_adapter_fallback,
 )
